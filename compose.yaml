@@ -1,0 +1,31 @@
+# Local start: docker compose up --build   (or: podman compose up --build)
+# Then open http://localhost:8080  (demo users: admin, hr, doc, audit / demo1234!)
+services:
+  db:
+    image: docker.io/library/postgres:17
+    environment:
+      POSTGRES_DB: ohs
+      POSTGRES_USER: ohs
+      POSTGRES_PASSWORD: ohs
+    volumes:
+      - ohs-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ohs -d ohs"]
+      interval: 5s
+      retries: 20
+  app:
+    build:
+      context: .
+      dockerfile: Containerfile
+    environment:
+      DATABASE_URL: postgres://ohs:ohs@db:5432/ohs
+      SESSION_SECRET: change-me
+      SEED_DEMO: "true"          # remove for real data
+      TZ: Europe/Berlin
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  ohs-db:

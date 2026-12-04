@@ -1,0 +1,235 @@
+{
+  "catalog_version": "2026-12-02",
+  "legal_status": "ArbMedVV as last amended by Art. 1 V v. 11.5.2026 (BGBl. 2026 I Nr. 136); AMR 2.1 Ausgabe Juli 2016, last amended GMBl Nr. 20 of 18 July 2025; GefStoffV as last amended by Art. 1 V v. 19.11.2026 (BGBl. 2026 I Nr. 351). Texts read on 2026-12-02.",
+  "source_format": "The field `source` of an occasion is a list separated by '; '. Each item starts with a source id from `sources`, followed by the detail that gave the value. '(Default AMR 2.1, verify)' marks a value that the law does not fix for this occasion.",
+  "sources": [
+    { "id": "arbmedvv", "title": "Verordnung zur arbeitsmedizinischen Vorsorge (ArbMedVV), §§ 3-6", "url": "https://www.gesetze-im-internet.de/arbmedvv/BJNR276810008.html", "accessed": "2026-12-02" },
+    { "id": "arbmedvv-anhang", "title": "ArbMedVV Anhang: Arbeitsmedizinische Pflicht- und Angebotsvorsorge", "url": "https://www.gesetze-im-internet.de/arbmedvv/anhang.html", "accessed": "2026-12-02" },
+    { "id": "amr-2-1", "title": "AMR 2.1 Fristen für die Veranlassung/das Angebot arbeitsmedizinischer Vorsorge (GMBl 2016 S. 558, zuletzt geändert GMBl 2025 S. 405), Nr. 3 Festlegung der Frist", "url": "https://vorschriften.bgn-branchenwissen.de/daten/tr/amr2_1/3.htm", "accessed": "2026-12-02" },
+    { "id": "amr-6-1", "title": "AMR 6.1 Fristen für die Aufbewahrung ärztlicher Unterlagen (GMBl 2014 S. 90), Nr. 3", "url": "https://vorschriften.bgn-branchenwissen.de/daten/tr/amr6_1/3.htm", "accessed": "2026-12-02" },
+    { "id": "amr-13-1", "title": "AMR 13.1 Tätigkeiten mit extremer Hitzebelastung, die zu einer besonderen Gefährdung führen können (GMBl 2021 S. 167)", "url": "https://vorschriften.bgn-branchenwissen.de/daten/tr/amr13_1/titel.htm", "accessed": "2026-12-02" },
+    { "id": "amr-13-3", "title": "AMR 13.3 Tätigkeiten im Freien mit intensiver Belastung durch natürliche UV-Strahlung (GMBl 2019 S. 697)", "url": "https://vorschriften.bgn-branchenwissen.de/daten/tr/amr13_3/titel.htm", "accessed": "2026-12-02" },
+    { "id": "amr-14-3", "title": "AMR 14.3 Tätigkeiten an Bildschirmgeräten (GMBl 2024 S. 369)", "url": "https://vorschriften.bgn-branchenwissen.de/daten/tr/amr14_3/titel.htm", "accessed": "2026-12-02" },
+    { "id": "gefstoffv-10a", "title": "GefStoffV § 10a Abs. 2: Expositionsverzeichnis KM 1A/1B 40 Jahre nach Ende der Exposition (formerly § 14 Abs. 3, now repealed)", "url": "https://www.gesetze-im-internet.de/gefstoffv_2010/__10a.html", "accessed": "2026-12-02" },
+    { "id": "product-retention", "title": "Product requirement: retention of the employer record 15 years after the later of exit and last record (spec section 6)", "url": "docs/SPEC.md", "accessed": "2026-12-02" }
+  ],
+  "occasions": [
+    {
+      "code": "noise-85", "title_de": "Lärm ≥ 85 dB(A) bzw. 137 dB(C)", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 1 Nr. 3",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (1) Nr. 3; amr-2-1 Nr. 3 (1) first before start, (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "vibration-hand-arm-5", "title_de": "Hand-Arm-Vibrationen A(8) ≥ 5 m/s²", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 1 Nr. 4 Buchst. a",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (1) Nr. 4 a; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "vibration-whole-body-limit", "title_de": "Ganzkörper-Vibrationen A(8) ≥ 1,15 m/s² (X/Y) oder ≥ 0,8 m/s² (Z)", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 1 Nr. 4 Buchst. b",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (1) Nr. 4 b; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "respiratory-protection-group-2-3", "title_de": "Atemschutzgeräte der Gruppen 2 und 3", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 4 Abs. 1 Nr. 1",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 4 (1) Nr. 1; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "wet-work-4h", "title_de": "Feuchtarbeit regelmäßig ≥ 4 Stunden je Tag", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 1 Abs. 1 Nr. 2 Buchst. a",
+      "first_before_start": true, "first_followup_months": 6, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 1 (1) Nr. 2 a (law text: 'vier Stunden oder mehr', not 'more than 4 h'); amr-2-1 Nr. 3 (2) a 6 months for wet work, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "carcinogen-listed-substance", "title_de": "Krebserzeugender/keimzellmutagener Gefahrstoff Kat. 1A/1B aus der Liste (z. B. Asbest, Benzol, Chrom-VI), wiederholte Exposition", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 1 Abs. 1 Nr. 1 Buchst. b; nachgehende Vorsorge Teil 1 Abs. 3 Nr. 1, § 5 Abs. 3",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": true, "post_exposure_months": 36, "retention_years": 40,
+      "source": "arbmedvv-anhang Teil 1 (1) Nr. 1 b, (3) Nr. 1; arbmedvv § 5 (3) post-exposure offer; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months also for nachgehende Vorsorge (counted from the previous Vorsorge, not from the end of exposure); gefstoffv-10a (2) Nr. 1 40 years; amr-6-1 Nr. 3 (1) 40 years for physician records"
+    },
+    {
+      "code": "welding-fume-above-3mg", "title_de": "Schweißen und Trennen von Metallen, Schweißrauch > 3 mg/m³", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 1 Abs. 1 Nr. 2 Buchst. b",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 1 (1) Nr. 2 b; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "isocyanates-mandatory", "title_de": "Isocyanate: regelmäßiger Hautkontakt oder > 0,05 mg/m³", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 1 Abs. 1 Nr. 2 Buchst. d",
+      "first_before_start": true, "first_followup_months": 6, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 1 (1) Nr. 2 d; amr-2-1 Nr. 3 (2) a 6 months for H334/H317 sensitisers (isocyanates are usually H334, the risk assessment decides, verify), (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "lead-above-15ug", "title_de": "Blei und anorganische Bleiverbindungen > 15 µg/m³", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 1 Abs. 1 Nr. 2 Buchst. h; nachgehende Vorsorge Teil 1 Abs. 3 Nr. 2",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": true, "post_exposure_months": 36, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 1 (1) Nr. 2 h (15 µg/m³ since V v. 11.5.2026), (3) Nr. 2; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years (amr-6-1 Nr. 3 (2) recommends 40 years for physician records on long-latency occupational diseases, verify)"
+    },
+    {
+      "code": "heat-extreme", "title_de": "Extreme Hitzebelastung mit besonderer Gefährdung", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 1 Nr. 1",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (1) Nr. 1; amr-13-1 scope (seasonal outdoor heat alone does not trigger it); amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "cold-extreme-minus-25", "title_de": "Extreme Kältebelastung (−25 °C und kälter)", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 1 Nr. 2",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (1) Nr. 2; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "diving-work", "title_de": "Taucherarbeiten mit Atemgasversorgung", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 1 Nr. 5",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (1) Nr. 5; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "optical-radiation-above-elv", "title_de": "Inkohärente künstliche optische Strahlung (z. B. UV-Strahler), Expositionsgrenzwerte überschritten", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 1 Nr. 6",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (1) Nr. 6 (incoherent radiation only, laser radiation is not a Vorsorge occasion in the Anhang); amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "tropics-stay", "title_de": "Tätigkeiten in Tropen, Subtropen und Auslandsaufenthalte mit besonderen klimatischen Belastungen und Infektionsgefährdungen", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 4 Abs. 1 Nr. 2; Angebot am Ende der Tätigkeit Teil 4 Abs. 2 Nr. 3",
+      "first_before_start": true, "first_followup_months": 24, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 4 (1) Nr. 2 (also physicians with Zusatzbezeichnung Tropenmedizin), (2) Nr. 3 one-time offer at the end of the activity (not modelled, see compliance.md); amr-2-1 Nr. 3 (2) b 24 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "bio-healthcare-hbv-hcv", "title_de": "Gesundheitswesen: regelmäßiger Kontakt mit Körperflüssigkeiten (Hepatitis B/C)", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 2 Abs. 1 Nr. 3 Buchst. c Doppelbuchst. bb",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 2 (1) Nr. 3 c bb, (2) Nr. 3 one-time offer at the end of the activity (not modelled); arbmedvv § 6 (2) vaccination offer; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "bio-lab-listed-agents", "title_de": "Labor/Forschung: regelmäßiger Kontakt zu infizierten Proben mit Erregern nach Anhang Teil 2 Abs. 1 Nr. 1", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 2 Abs. 1 Nr. 3 Buchst. a",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 2 (1) Nr. 3 a, (2) Nr. 3 one-time offer at the end of the activity (not modelled); amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "bio-wastewater-hav", "title_de": "Kläranlage/Kanalisation: Kontakt zu fäkalienhaltigen Abwässern (Hepatitis A)", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 2 Abs. 1 Nr. 3 Buchst. i",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 2 (1) Nr. 3 i; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "display-work", "title_de": "Tätigkeiten an Bildschirmgeräten", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 4 Abs. 2 Nr. 1",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 4 (2) Nr. 1 (includes offer of eye and vision test); amr-14-3 Nr. 1 refers intervals to AMR 2.1; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "noise-80", "title_de": "Lärm > 80 dB(A) bzw. 135 dB(C)", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 2 Nr. 1",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (2) Nr. 1; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "vibration-hand-arm-2-5", "title_de": "Hand-Arm-Vibrationen A(8) > 2,5 m/s²", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 2 Nr. 2 Buchst. a",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (2) Nr. 2 a; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "vibration-whole-body-0-5", "title_de": "Ganzkörper-Vibrationen A(8) > 0,5 m/s²", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 2 Nr. 2 Buchst. b",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (2) Nr. 2 b; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "respiratory-protection-group-1", "title_de": "Atemschutzgeräte der Gruppe 1", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 4 Abs. 2 Nr. 2",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 4 (2) Nr. 2; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "wet-work-2h", "title_de": "Feuchtarbeit regelmäßig > 2 Stunden je Tag", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 1 Abs. 2 Nr. 2 Buchst. e",
+      "first_before_start": true, "first_followup_months": 6, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 1 (2) Nr. 2 e; amr-2-1 Nr. 3 (2) a 6 months for wet work, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "carcinogen-other-substance", "title_de": "Sonstiger krebserzeugender/keimzellmutagener Gefahrstoff oder Tätigkeit Kat. 1A/1B, wiederholte Exposition", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 1 Abs. 2 Nr. 2 Buchst. d; nachgehende Vorsorge Teil 1 Abs. 3 Nr. 1, § 5 Abs. 3",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": true, "post_exposure_months": 36, "retention_years": 40,
+      "source": "arbmedvv-anhang Teil 1 (2) Nr. 2 d, (3) Nr. 1; arbmedvv § 5 (3) post-exposure offer; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months also for nachgehende Vorsorge; gefstoffv-10a (2) Nr. 1 40 years; amr-6-1 Nr. 3 (1) 40 years for physician records"
+    },
+    {
+      "code": "optical-radiation-possible", "title_de": "Inkohärente künstliche optische Strahlung, Überschreitung der Expositionsgrenzwerte möglich", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 2 Nr. 3",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (2) Nr. 3; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "musculoskeletal-load", "title_de": "Wesentlich erhöhte körperliche Belastung des Muskel-Skelett-Systems (Lasten, repetitive Tätigkeit, Zwangshaltung)", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 2 Nr. 4",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (2) Nr. 4; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "uv-natural-outdoor", "title_de": "Tätigkeiten im Freien mit natürlicher UV-Strahlung ≥ 1 Stunde je Tag", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 2 Nr. 5",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 3 (2) Nr. 5; amr-2-1 Nr. 3 (2) c 12 months maximum, (3) 36 months; amr-13-3 Nr. 5 recommends the second Vorsorge after the first summer in the same calendar year (physician shortens, not modelled); product-retention 15 years"
+    },
+    {
+      "code": "sensitising-substances-other", "title_de": "Sonstige atemwegs- oder hautsensibilisierende Stoffe (H334/H317)", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 1 Abs. 2 Nr. 2 Buchst. k",
+      "first_before_start": true, "first_followup_months": 6, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 1 (2) Nr. 2 k; amr-2-1 Nr. 3 (2) a 6 months for H334/H317 sensitisers, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "solvents-listed", "title_de": "Lösemittel nach Liste (u. a. n-Hexan, Toluol, Xylol, Dichlormethan)", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 1 Abs. 2 Nr. 2 Buchst. c",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 1 (2) Nr. 2 c; amr-2-1 Nr. 3 (2) c 12 months, (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "bio-protection-level-3", "title_de": "Biostoffe Risikogruppe 3 (gezielt) bzw. Schutzstufe 3 (nicht gezielt), ohne Pflichtvorsorge", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 2 Abs. 2 Nr. 1 Buchst. a",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv-anhang Teil 2 (2) Nr. 1 a; amr-2-1 Nr. 3 (2) c 12 months (6 months if the agent is sensitising or toxic, Nr. 3 (2) a), (3) 36 months; product-retention 15 years"
+    },
+    {
+      "code": "wish-generic", "title_de": "Wunschvorsorge auf Wunsch des Beschäftigten", "kind": "wish",
+      "legal_ref": "ArbMedVV § 5a i. V. m. § 11 ArbSchG",
+      "first_before_start": true, "first_followup_months": 12, "followup_months": 36,
+      "post_exposure_offer": false, "post_exposure_months": null, "retention_years": 15,
+      "source": "arbmedvv § 5a (the employer must enable it on request, 'start_date' of the exposure row = date of the request, so the first date is due at once); amr-2-1 sets no interval for Wunschvorsorge: 12/36 months (Default AMR 2.1, verify); product-retention 15 years"
+    }
+  ]
+}

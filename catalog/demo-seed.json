@@ -1,0 +1,183 @@
+{
+  "note": "Fictional demo data. No real persons. Offsets are days relative to today (APP_NOW or the real date) at seed time. Scenarios per employee: catalog/README.md.",
+  "employees": [
+    {
+      "personnel_no": "P-1001", "first_name": "Max", "last_name": "Mustermann",
+      "birth_date": "1979-04-12", "department": "Produktion",
+      "entry_offset_days": -2100, "exit_offset_days": null, "legal_hold": false,
+      "exposures": [
+        { "occasion_code": "noise-85", "start_offset_days": -2000, "end_offset_days": null, "note": "Stanzerei Halle 2, Lex,8h 88 dB(A)" }
+      ],
+      "offers": [],
+      "checks": [
+        { "occasion_code": "noise-85", "performed_offset_days": -2010, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "noise-85", "performed_offset_days": -1640, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null }
+      ]
+    },
+    {
+      "personnel_no": "P-1002", "first_name": "Erika", "last_name": "Musterfrau",
+      "birth_date": "1986-09-30", "department": "Labor",
+      "entry_offset_days": -1300, "exit_offset_days": null, "legal_hold": false,
+      "exposures": [
+        { "occasion_code": "respiratory-protection-group-2-3", "start_offset_days": -1200, "end_offset_days": null, "note": "Vollmaske mit Gasfilter bei Ansatz von Reagenzien" }
+      ],
+      "offers": [],
+      "checks": [
+        { "occasion_code": "respiratory-protection-group-2-3", "performed_offset_days": -1210, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "respiratory-protection-group-2-3", "performed_offset_days": -850, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": -30 }
+      ]
+    },
+    {
+      "personnel_no": "P-1003", "first_name": "Jonas", "last_name": "Platzhalter",
+      "birth_date": "2001-02-17", "department": "Produktion",
+      "entry_offset_days": -3, "exit_offset_days": null, "legal_hold": false,
+      "exposures": [
+        { "occasion_code": "noise-85", "start_offset_days": -3, "end_offset_days": null, "note": "Neueinstellung, Stanzerei Halle 2" }
+      ],
+      "offers": [],
+      "checks": []
+    },
+    {
+      "personnel_no": "P-1004", "first_name": "Klara", "last_name": "Testfeld",
+      "birth_date": "1990-06-05", "department": "Verwaltung",
+      "entry_offset_days": -2500, "exit_offset_days": null, "legal_hold": false,
+      "exposures": [
+        { "occasion_code": "display-work", "start_offset_days": -400, "end_offset_days": null, "note": "Wechsel in die Buchhaltung, Bildschirmarbeitsplatz" }
+      ],
+      "offers": [
+        { "occasion_code": "display-work", "offered_offset_days": -400, "response": "declined", "responded_offset_days": -395 }
+      ],
+      "checks": []
+    },
+    {
+      "personnel_no": "P-1005", "first_name": "Paul", "last_name": "Beispiel",
+      "birth_date": "1968-11-23", "department": "Produktion",
+      "entry_offset_days": -3100, "exit_offset_days": -760, "legal_hold": false,
+      "exposures": [
+        { "occasion_code": "carcinogen-listed-substance", "start_offset_days": -3000, "end_offset_days": -760, "note": "Galvanik, Chrom-VI-Verbindungen" }
+      ],
+      "offers": [],
+      "checks": [
+        { "occasion_code": "carcinogen-listed-substance", "performed_offset_days": -3010, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "carcinogen-listed-substance", "performed_offset_days": -2650, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "carcinogen-listed-substance", "performed_offset_days": -1560, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "carcinogen-listed-substance", "performed_offset_days": -800, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null }
+      ]
+    },
+    {
+      "personnel_no": "P-1006", "first_name": "Otto", "last_name": "Normal",
+      "birth_date": "1955-03-08", "department": "Logistik",
+      "entry_offset_days": -9000, "exit_offset_days": -5900, "legal_hold": false,
+      "exposures": [
+        { "occasion_code": "noise-80", "start_offset_days": -8000, "end_offset_days": -5900, "note": "Kommissionierung mit Förderanlage" }
+      ],
+      "offers": [
+        { "occasion_code": "noise-80", "offered_offset_days": -6400, "response": "accepted", "responded_offset_days": -6395 }
+      ],
+      "checks": [
+        { "occasion_code": "noise-80", "performed_offset_days": -6380, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null }
+      ]
+    },
+    {
+      "personnel_no": "P-1007", "first_name": "Greta", "last_name": "Demo",
+      "birth_date": "1958-12-01", "department": "Verwaltung",
+      "entry_offset_days": -9500, "exit_offset_days": -6000, "legal_hold": true,
+      "exposures": [
+        { "occasion_code": "display-work", "start_offset_days": -9000, "end_offset_days": -6000, "note": "Sachbearbeitung Einkauf" }
+      ],
+      "offers": [
+        { "occasion_code": "display-work", "offered_offset_days": -6250, "response": "accepted", "responded_offset_days": -6245 }
+      ],
+      "checks": [
+        { "occasion_code": "display-work", "performed_offset_days": -6200, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null }
+      ]
+    },
+    {
+      "personnel_no": "P-1008", "first_name": "Mia", "last_name": "Fiktiv",
+      "birth_date": "1993-07-19", "department": "Verwaltung",
+      "entry_offset_days": -1600, "exit_offset_days": null, "legal_hold": false,
+      "exposures": [
+        { "occasion_code": "display-work", "start_offset_days": -1500, "end_offset_days": null, "note": "Personalabteilung" }
+      ],
+      "offers": [
+        { "occasion_code": "display-work", "offered_offset_days": -1510, "response": "accepted", "responded_offset_days": -1508 },
+        { "occasion_code": "display-work", "offered_offset_days": -1150, "response": "accepted", "responded_offset_days": -1148 },
+        { "occasion_code": "display-work", "offered_offset_days": -110, "response": "accepted", "responded_offset_days": -108 }
+      ],
+      "checks": [
+        { "occasion_code": "display-work", "performed_offset_days": -1505, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "display-work", "performed_offset_days": -1140, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "display-work", "performed_offset_days": -100, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null }
+      ]
+    },
+    {
+      "personnel_no": "P-1009", "first_name": "Hans", "last_name": "Probe",
+      "birth_date": "1975-01-28", "department": "Produktion",
+      "entry_offset_days": -1200, "exit_offset_days": null, "legal_hold": false,
+      "exposures": [
+        { "occasion_code": "noise-85", "start_offset_days": -1100, "end_offset_days": null, "note": "Schweißerei, Lex,8h 86 dB(A)" },
+        { "occasion_code": "welding-fume-above-3mg", "start_offset_days": -1100, "end_offset_days": null, "note": "MAG-Schweißen" },
+        { "occasion_code": "respiratory-protection-group-2-3", "start_offset_days": -1100, "end_offset_days": null, "note": "Gebläsefiltergerät beim Schweißen" },
+        { "occasion_code": "display-work", "start_offset_days": 10, "end_offset_days": null, "note": "ab nächster Woche zusätzlich Arbeitsvorbereitung am Bildschirm" }
+      ],
+      "offers": [
+        { "occasion_code": "display-work", "offered_offset_days": -5, "response": "pending", "responded_offset_days": null }
+      ],
+      "checks": [
+        { "occasion_code": "noise-85", "performed_offset_days": -1105, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "noise-85", "performed_offset_days": -740, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "welding-fume-above-3mg", "performed_offset_days": -1105, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "welding-fume-above-3mg", "performed_offset_days": -740, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "respiratory-protection-group-2-3", "performed_offset_days": -1105, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "respiratory-protection-group-2-3", "performed_offset_days": -740, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": 30 }
+      ]
+    },
+    {
+      "personnel_no": "P-1010", "first_name": "Lotte", "last_name": "Muster",
+      "birth_date": "1988-10-14", "department": "Labor",
+      "entry_offset_days": -1050, "exit_offset_days": null, "legal_hold": false,
+      "exposures": [
+        { "occasion_code": "bio-lab-listed-agents", "start_offset_days": -1000, "end_offset_days": null, "note": "Mikrobiologie, Proben mit Hepatitis-B-Verdacht" },
+        { "occasion_code": "wet-work-2h", "start_offset_days": -1000, "end_offset_days": null, "note": "Handschuhtragezeit ca. 3 h je Tag" }
+      ],
+      "offers": [
+        { "occasion_code": "wet-work-2h", "offered_offset_days": -1010, "response": "accepted", "responded_offset_days": -1008 },
+        { "occasion_code": "wet-work-2h", "offered_offset_days": -830, "response": "accepted", "responded_offset_days": -828 }
+      ],
+      "checks": [
+        { "occasion_code": "bio-lab-listed-agents", "performed_offset_days": -1005, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "bio-lab-listed-agents", "performed_offset_days": -640, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "wet-work-2h", "performed_offset_days": -1005, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "wet-work-2h", "performed_offset_days": -820, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null }
+      ]
+    },
+    {
+      "personnel_no": "P-1011", "first_name": "Fritz", "last_name": "Erfunden",
+      "birth_date": "1982-05-03", "department": "Logistik",
+      "entry_offset_days": -2100, "exit_offset_days": null, "legal_hold": false,
+      "exposures": [
+        { "occasion_code": "vibration-whole-body-0-5", "start_offset_days": -2000, "end_offset_days": null, "note": "Gabelstapler im Außenlager" }
+      ],
+      "offers": [
+        { "occasion_code": "vibration-whole-body-0-5", "offered_offset_days": -2010, "response": "accepted", "responded_offset_days": -2008 },
+        { "occasion_code": "vibration-whole-body-0-5", "offered_offset_days": -1650, "response": "accepted", "responded_offset_days": -1648 },
+        { "occasion_code": "vibration-whole-body-0-5", "offered_offset_days": -555, "response": "accepted", "responded_offset_days": -553 }
+      ],
+      "checks": [
+        { "occasion_code": "vibration-whole-body-0-5", "performed_offset_days": -2005, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "vibration-whole-body-0-5", "performed_offset_days": -1640, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null },
+        { "occasion_code": "vibration-whole-body-0-5", "performed_offset_days": -545, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null }
+      ]
+    },
+    {
+      "personnel_no": "P-1012", "first_name": "Hanna", "last_name": "Exempel",
+      "birth_date": "1997-08-22", "department": "Logistik",
+      "entry_offset_days": 14, "exit_offset_days": null, "legal_hold": false,
+      "exposures": [
+        { "occasion_code": "tropics-stay", "start_offset_days": 14, "end_offset_days": null, "note": "Einsatz Lieferantenaudit Südostasien, 6 Monate" }
+      ],
+      "offers": [],
+      "checks": []
+    }
+  ]
+}

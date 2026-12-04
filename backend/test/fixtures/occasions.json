@@ -1,0 +1,26 @@
+{
+  "catalog_version": "2026-12-02-test",
+  "sources": [{ "id": "arbmedvv", "title": "ArbMedVV", "url": "https://www.gesetze-im-internet.de/arbmedvv/" }],
+  "occasions": [
+    { "code": "noise-85", "title_de": "Lärm ≥ 85 dB(A)", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 3 Abs. 1 Nr. 3", "first_before_start": true,
+      "first_followup_months": 12, "followup_months": 36, "post_exposure_offer": false,
+      "post_exposure_months": null, "retention_years": 15, "source": "arbmedvv; amr-2-1" },
+    { "code": "display-work", "title_de": "Tätigkeiten an Bildschirmgeräten", "kind": "offer",
+      "legal_ref": "ArbMedVV Anhang Teil 4 Abs. 2 Nr. 1", "first_before_start": true,
+      "first_followup_months": 36, "followup_months": 36, "post_exposure_offer": false,
+      "post_exposure_months": null, "retention_years": 15, "source": "arbmedvv; amr-2-1" },
+    { "code": "carcinogen-k1", "title_de": "Krebserzeugende Gefahrstoffe Kat. 1A/1B", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 1 Abs. 1 Nr. 1", "first_before_start": true,
+      "first_followup_months": 12, "followup_months": 12, "post_exposure_offer": true,
+      "post_exposure_months": 60, "retention_years": 40, "source": "arbmedvv; amr-2-1; gefstoffv-14" },
+    { "code": "wet-work-4h", "title_de": "Feuchtarbeit > 4 Stunden", "kind": "mandatory",
+      "legal_ref": "ArbMedVV Anhang Teil 1 Abs. 1 Nr. 3", "first_before_start": false,
+      "first_followup_months": 6, "followup_months": 24, "post_exposure_offer": false,
+      "post_exposure_months": null, "retention_years": 15, "source": "arbmedvv; amr-2-1 (test values)" },
+    { "code": "wish-general", "title_de": "Wunschvorsorge", "kind": "wish",
+      "legal_ref": "ArbMedVV § 5a", "first_before_start": false,
+      "first_followup_months": null, "followup_months": null, "post_exposure_offer": false,
+      "post_exposure_months": null, "retention_years": 15, "source": "arbmedvv" }
+  ]
+}

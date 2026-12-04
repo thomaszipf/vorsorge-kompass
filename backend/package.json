@@ -1,0 +1,20 @@
+{
+  "name": "occupational-health-tracker-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vorsorge-Kompass backend: ArbMedVV planning, proof and retention API",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test --test-concurrency=4 \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.5",
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.8",
+    "pg": "^8.23.1"
+  }
+}

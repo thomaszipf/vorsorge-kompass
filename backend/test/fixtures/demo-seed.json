@@ -1,0 +1,17 @@
+{ "employees": [
+  { "personnel_no": "P-1001", "first_name": "Max", "last_name": "Muster", "birth_date": "1985-03-02",
+    "department": "Produktion", "entry_offset_days": -2000, "exit_offset_days": null, "legal_hold": false,
+    "exposures": [ { "occasion_code": "noise-85", "start_offset_days": -2000, "end_offset_days": null, "note": "Stanzerei" } ],
+    "offers": [],
+    "checks": [ { "occasion_code": "noise-85", "performed_offset_days": -1300, "physician_name": "Dr. Anna Arbeitsmed", "certificate_issued": true, "next_due_offset_days": null } ] },
+  { "personnel_no": "P-1002", "first_name": "Erika", "last_name": "Beispiel", "birth_date": "1990-07-11",
+    "department": "Verwaltung", "entry_offset_days": -800, "exit_offset_days": null, "legal_hold": true,
+    "exposures": [ { "occasion_code": "display-work", "start_offset_days": -800, "end_offset_days": null, "note": "Büro" } ],
+    "offers": [ { "occasion_code": "display-work", "offered_offset_days": -400, "response": "declined", "responded_offset_days": -395 } ],
+    "checks": [] },
+  { "personnel_no": "P-1003", "first_name": "Otto", "last_name": "Alt", "birth_date": "1950-01-01",
+    "department": "Labor", "entry_offset_days": -9000, "exit_offset_days": -5900, "legal_hold": false,
+    "exposures": [ { "occasion_code": "noise-85", "start_offset_days": -9000, "end_offset_days": null, "note": null } ],
+    "offers": [],
+    "checks": [ { "occasion_code": "noise-85", "performed_offset_days": -6000, "physician_name": "Dr. Alt", "certificate_issued": true, "next_due_offset_days": null } ] }
+] }
